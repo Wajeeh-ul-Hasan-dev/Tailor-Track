@@ -39,17 +39,7 @@ input validation
    Google Colab and run the cells
 ## Screenshots
 
-### Dashboard
-![Dashboard](screenshots/dashboard.png)
 
-### Customers
-![Customers](screenshots/customers.png)
-
-### Orders
-![Orders](screenshots/orders.png)
-
-### Payments
-![Payments](screenshots/payments.png)
 ## My role
 Team lead of a 5-person group project. I built the GUI independently,
 co-developed the CLI version, and helped teammates understand the code.
