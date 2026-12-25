@@ -38,7 +38,19 @@ input validation
 5. For the CLI version, open the `.ipynb` file in Jupyter Notebook or
    Google Colab and run the cells
 ## Screenshots
+## Screenshots
 
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Customers
+![Customers](screenshots/customers.png)
+
+### Orders
+![Orders](screenshots/orders.png)
+
+### Payments
+![Payments](screenshots/payments.png)
 
 ## My role
 Team lead of a 5-person group project. I built the GUI independently,
